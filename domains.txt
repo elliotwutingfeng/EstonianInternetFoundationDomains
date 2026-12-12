@@ -25,16 +25,27 @@
 00016.ee
 00017.ee
 00018.ee
+00020.ee
 00022.ee
 00025.ee
 000287.ee
+00030.ee
+00033.ee
 00034.ee
 0005.ee
+00050.ee
 00055.ee
 0005sa.ee
+00060.ee
+00066.ee
 0007.ee
+00070.ee
+00077.ee
 0008.ee
+00080.ee
+00088.ee
 0009.ee
+00090.ee
 00099.ee
 001.ee
 00100.ee
@@ -1291,6 +1302,7 @@
 0786.ee
 0787.ee
 0788.ee
+07884.ee
 0789.ee
 079.ee
 0790.ee
@@ -1434,6 +1446,7 @@
 088.ee
 0880.ee
 08801.ee
+08808.ee
 0881.ee
 08814.ee
 0882.ee
@@ -1735,6 +1748,7 @@
 100s.ee
 100sammuinseneerias.ee
 101.ee
+1010.ee
 10101.ee
 101010.ee
 1010data.ee
@@ -1930,6 +1944,7 @@
 1110.ee
 11100.ee
 11104.ee
+11109.ee
 1111.ee
 11111.ee
 111111.ee
@@ -1951,6 +1966,7 @@
 11188.ee
 111888.ee
 1119.ee
+11191.ee
 11192.ee
 11194.ee
 111ark.ee
@@ -1992,6 +2008,7 @@
 1134.ee
 11344.ee
 11345.ee
+11346.ee
 1135.ee
 11352.ee
 11355.ee
@@ -2082,6 +2099,7 @@
 1174.ee
 1175.ee
 11755.ee
+11756.ee
 1176.ee
 11760.ee
 117607.ee
@@ -2316,6 +2334,7 @@
 1256.ee
 12561.ee
 1257.ee
+1258.ee
 1259.ee
 12593.ee
 126.ee
@@ -2354,6 +2373,7 @@
 1275.ee
 1276.ee
 1277.ee
+1278.ee
 12783.ee
 12789.ee
 1279.ee
@@ -2387,6 +2407,7 @@
 1293.ee
 1294.ee
 12946.ee
+1295.ee
 12956.ee
 12959.ee
 1296.ee
@@ -2505,6 +2526,7 @@
 1340.ee
 1341.ee
 1342.ee
+13429.ee
 1343.ee
 1344.ee
 13444.ee
@@ -2512,6 +2534,7 @@
 13456.ee
 134567.ee
 1346.ee
+13467.ee
 13468.ee
 1347.ee
 13473.ee
@@ -3532,6 +3555,7 @@
 1820.ee
 18206.ee
 1821.ee
+18218.ee
 1822.ee
 1823.ee
 1824.ee
@@ -4278,6 +4302,7 @@
 2062.ee
 20627.ee
 2063.ee
+20638.ee
 2064.ee
 2065.ee
 2066.ee
@@ -4440,6 +4465,7 @@
 21461.ee
 2147.ee
 214714.ee
+2148.ee
 2149.ee
 21496.ee
 21497.ee
@@ -5238,6 +5264,7 @@
 2493.ee
 2494.ee
 2495.ee
+24956.ee
 2497.ee
 2498.ee
 24982.ee
@@ -5416,6 +5443,7 @@
 25584.ee
 2559.ee
 25596.ee
+25598.ee
 256.ee
 2560.ee
 25600.ee
@@ -5463,6 +5491,7 @@
 25819.ee
 2582.ee
 2583.ee
+25837.ee
 2584.ee
 2585.ee
 25859.ee
@@ -5487,6 +5516,7 @@
 2594.ee
 25948.ee
 2595.ee
+25956.ee
 25959.ee
 2596.ee
 2597.ee
@@ -5667,6 +5697,7 @@
 2678.ee
 26788.ee
 2679.ee
+26796.ee
 26799.ee
 268.ee
 2680.ee
@@ -5825,6 +5856,7 @@
 27605.ee
 27608.ee
 2761.ee
+27615.ee
 2762.ee
 27620.ee
 2764.ee
@@ -5872,6 +5904,7 @@
 27859.ee
 2786.ee
 2787.ee
+27876.ee
 2788.ee
 27881.ee
 2789.ee
@@ -6419,6 +6452,7 @@
 30264.ee
 3027.ee
 3028.ee
+30282.ee
 30287.ee
 3029.ee
 303.ee
@@ -6697,6 +6731,7 @@
 3175.ee
 31759.ee
 3176.ee
+31763.ee
 3177.ee
 31770.ee
 31777.ee
@@ -6924,6 +6959,7 @@
 3286.ee
 32867.ee
 3287.ee
+32872.ee
 32873.ee
 3289.ee
 32890.ee
@@ -7195,6 +7231,7 @@
 33732.ee
 33733.ee
 3374.ee
+3375.ee
 33754.ee
 33755.ee
 33756.ee
@@ -7237,6 +7274,7 @@
 3393.ee
 3394.ee
 33942.ee
+3395.ee
 3396.ee
 3397.ee
 33975.ee
@@ -7457,6 +7495,7 @@
 3489.ee
 349.ee
 3490.ee
+3491.ee
 3492.ee
 34929.ee
 3493.ee
@@ -7553,6 +7592,7 @@
 3517.ee
 35172.ee
 3518.ee
+35185.ee
 3519.ee
 352.ee
 3520.ee
@@ -7606,6 +7646,7 @@
 35456.ee
 3546.ee
 35464.ee
+35466.ee
 35469.ee
 3547.ee
 35470.ee
@@ -7722,6 +7763,7 @@
 3598.ee
 35981.ee
 3599.ee
+35995.ee
 35e.ee
 35fit.ee
 35mm.ee
@@ -8030,6 +8072,7 @@
 3691.ee
 36918.ee
 3692.ee
+36929.ee
 3693.ee
 3694.ee
 36943.ee
@@ -8139,6 +8182,7 @@
 3730.ee
 37305030311.ee
 3731.ee
+3732.ee
 3733.ee
 3734.ee
 3735.ee
@@ -8191,6 +8235,7 @@
 37577.ee
 3758.ee
 3759.ee
+37591.ee
 37599.ee
 3760.ee
 37600.ee
@@ -8288,6 +8333,7 @@
 38102.ee
 38105.ee
 3811.ee
+38117.ee
 3812.ee
 38126.ee
 38129.ee
@@ -8405,6 +8451,7 @@
 3864.ee
 38649.ee
 3865.ee
+38653.ee
 3866.ee
 38662.ee
 3867.ee
@@ -8569,6 +8616,7 @@
 3950.ee
 39500.ee
 39501.ee
+3951.ee
 39516.ee
 39523.ee
 39527.ee
@@ -9271,6 +9319,7 @@
 41857.ee
 4186.ee
 41869.ee
+4187.ee
 41871.ee
 41874.ee
 41879.ee
@@ -9320,6 +9369,7 @@
 42103.ee
 42106.ee
 4211.ee
+42113.ee
 4212.ee
 42128.ee
 42129.ee
@@ -9627,6 +9677,7 @@
 4366.ee
 4367.ee
 43689.ee
+4369.ee
 437.ee
 4370.ee
 4371.ee
@@ -9651,6 +9702,7 @@
 43838.ee
 4384.ee
 4385.ee
+43851.ee
 4386.ee
 4387.ee
 43874.ee
@@ -10085,10 +10137,12 @@
 4577.ee
 45773.ee
 45778.ee
+4578.ee
 4579.ee
 45792.ee
 45795.ee
 458.ee
+4580.ee
 45805.ee
 45807.ee
 4581.ee
@@ -10164,6 +10218,7 @@
 46218.ee
 46219.ee
 4622.ee
+46229.ee
 4623.ee
 46234.ee
 4624.ee
@@ -10183,6 +10238,7 @@
 46322.ee
 4633.ee
 4634.ee
+46345.ee
 4635.ee
 46351.ee
 46359.ee
@@ -10463,6 +10519,7 @@
 47756.ee
 4776.ee
 4777.ee
+47772.ee
 477762.ee
 4778.ee
 47783.ee
@@ -11289,6 +11346,7 @@
 51358.ee
 5136.ee
 5137.ee
+51375.ee
 51379.ee
 5138.ee
 51383.ee
@@ -11322,6 +11380,7 @@
 51539.ee
 5154.ee
 5155.ee
+51553.ee
 5156.ee
 51560.ee
 5157.ee
@@ -11351,6 +11410,7 @@
 5170.ee
 5171.ee
 51716.ee
+5172.ee
 51720.ee
 51726.ee
 51729.ee
@@ -11535,6 +11595,7 @@
 5256.ee
 5257.ee
 52570.ee
+52571.ee
 52574.ee
 5258.ee
 52587.ee
@@ -11609,6 +11670,7 @@
 5293.ee
 52937.ee
 5294.ee
+52948.ee
 5295.ee
 52953.ee
 5296.ee
@@ -11704,6 +11766,7 @@
 53419.ee
 5342.ee
 5343.ee
+53439.ee
 5344.ee
 53443.ee
 53444.ee
@@ -11749,6 +11812,7 @@
 53675.ee
 5368.ee
 53686.ee
+5369.ee
 537.ee
 5370.ee
 53706.ee
@@ -11763,6 +11827,7 @@
 5375.ee
 53757.ee
 5376.ee
+53760.ee
 5377.ee
 537797.ee
 5378.ee
@@ -11958,6 +12023,7 @@
 54777.ee
 5478.ee
 54784.ee
+54788.ee
 5479.ee
 548.ee
 5480.ee
@@ -11984,6 +12050,7 @@
 5490.ee
 54903.ee
 5491.ee
+5492.ee
 54923.ee
 54925.ee
 5493.ee
@@ -12150,6 +12217,7 @@
 55607.ee
 5561.ee
 55613.ee
+55614.ee
 55618.ee
 5562.ee
 55627.ee
@@ -12405,6 +12473,7 @@
 56885.ee
 56888.ee
 5689.ee
+56896.ee
 569.ee
 5690.ee
 56908.ee
@@ -12529,6 +12598,7 @@
 5761.ee
 5762.ee
 57620.ee
+57629.ee
 5763.ee
 57630.ee
 57632.ee
@@ -12543,6 +12613,7 @@
 5769.ee
 577.ee
 5770.ee
+57703.ee
 5771.ee
 57715.ee
 5772.ee
@@ -12602,6 +12673,7 @@
 57963.ee
 57968.ee
 5797.ee
+57973.ee
 57975.ee
 5798.ee
 57984.ee
@@ -12634,6 +12706,7 @@
 5810.ee
 5811.ee
 5812.ee
+58125.ee
 58128.ee
 5813.ee
 58130.ee
@@ -12684,6 +12757,7 @@
 5839.ee
 58395.ee
 584.ee
+5840.ee
 5841.ee
 58410.ee
 58417.ee
@@ -12870,6 +12944,7 @@
 59283.ee
 5929.ee
 59292.ee
+5930.ee
 59302.ee
 59308.ee
 5931.ee
@@ -12887,6 +12962,7 @@
 59375.ee
 5938.ee
 59386.ee
+59389.ee
 5939.ee
 594.ee
 5940.ee
@@ -12980,6 +13056,7 @@
 59749.ee
 5975.ee
 5976.ee
+59760.ee
 59765.ee
 5977.ee
 59777.ee
@@ -13435,6 +13512,7 @@
 6187.ee
 6188.ee
 61888.ee
+6189.ee
 61898.ee
 619.ee
 6190.ee
@@ -13454,6 +13532,7 @@
 61968.ee
 61978.ee
 6198.ee
+61981.ee
 6199.ee
 61e.ee
 62.ee
@@ -13583,6 +13662,7 @@
 6246.ee
 62464.ee
 6247.ee
+62479.ee
 6248.ee
 62480.ee
 62486.ee
@@ -13825,6 +13905,7 @@
 6355.ee
 63552.ee
 63554.ee
+6356.ee
 63561.ee
 6357.ee
 63572.ee
@@ -13863,6 +13944,7 @@
 6372.ee
 63721.ee
 6373.ee
+63732.ee
 63736.ee
 6374.ee
 63741.ee
@@ -14351,9 +14433,11 @@
 66230.ee
 66233.ee
 66237.ee
+6624.ee
 6625.ee
 6626.ee
 6627.ee
+6628.ee
 66281.ee
 66288.ee
 66289.ee
@@ -14795,6 +14879,7 @@
 6795.ee
 67952.ee
 6796.ee
+67966.ee
 6797.ee
 6798.ee
 6799.ee
@@ -14959,6 +15044,7 @@
 68668.ee
 6867.ee
 68671.ee
+68673.ee
 6868.ee
 68681.ee
 68687.ee
@@ -15096,6 +15182,7 @@
 6928.ee
 69287.ee
 6929.ee
+69296.ee
 693.ee
 6930.ee
 69305.ee
@@ -15462,6 +15549,7 @@
 7049.ee
 7050.ee
 70501.ee
+70503.ee
 7051.ee
 70516.ee
 7052.ee
@@ -15620,11 +15708,13 @@
 7142.ee
 71423.ee
 7143.ee
+71432.ee
 71434.ee
 7144.ee
 71443.ee
 71446.ee
 7145.ee
+71453.ee
 7146.ee
 7147.ee
 71472.ee
@@ -15769,6 +15859,7 @@
 7224.ee
 72243.ee
 7225.ee
+7227.ee
 7229.ee
 723.ee
 7230.ee
@@ -15791,10 +15882,12 @@
 7241.ee
 72413.ee
 72415.ee
+72417.ee
 7242.ee
 72422.ee
 72425.ee
 7243.ee
+72436.ee
 7244.ee
 7245.ee
 72452.ee
@@ -16363,6 +16456,7 @@
 7556.ee
 75563.ee
 75566.ee
+7557.ee
 75576.ee
 75579.ee
 7558.ee
@@ -16543,6 +16637,7 @@
 7661.ee
 76612.ee
 7662.ee
+76627.ee
 76628.ee
 7663.ee
 76633.ee
@@ -16608,6 +16703,7 @@
 76900.ee
 76905.ee
 7691.ee
+76911.ee
 76912.ee
 7692.ee
 7693.ee
@@ -16737,6 +16833,7 @@
 77514.ee
 7752.ee
 7753.ee
+77537.ee
 7754.ee
 7755.ee
 77555.ee
@@ -17050,6 +17147,7 @@
 78825.ee
 7883.ee
 78831.ee
+78837.ee
 7884.ee
 7885.ee
 7886.ee
@@ -17246,6 +17344,7 @@
 7967.ee
 79671.ee
 7968.ee
+79681.ee
 7969.ee
 79695.ee
 79696.ee
@@ -17468,6 +17567,7 @@
 8046.ee
 80463.ee
 80469.ee
+8047.ee
 80478.ee
 8048.ee
 8049.ee
@@ -17475,6 +17575,7 @@
 80492.ee
 80496.ee
 805.ee
+8050.ee
 8051.ee
 8052.ee
 8053.ee
@@ -17484,6 +17585,7 @@
 80558.ee
 8056.ee
 8057.ee
+8058.ee
 80584.ee
 80585.ee
 8059.ee
@@ -17499,6 +17601,7 @@
 8065.ee
 8066.ee
 80661.ee
+8067.ee
 8068.ee
 80681.ee
 80686.ee
@@ -17529,9 +17632,13 @@
 8080.ee
 80803.ee
 80809.ee
+8081.ee
 80813.ee
 80816.ee
+8082.ee
+8083.ee
 80830.ee
+8084.ee
 8085.ee
 80858.ee
 8086.ee
@@ -17541,12 +17648,15 @@
 8089.ee
 809.ee
 8090.ee
+8091.ee
 8092.ee
 80922.ee
 80924.ee
 80929.ee
+8093.ee
 8094.ee
 80946.ee
+8095.ee
 8096.ee
 80969.ee
 8097.ee
@@ -17562,6 +17672,7 @@
 81024.ee
 8103.ee
 8104.ee
+8105.ee
 8106.ee
 81063.ee
 8107.ee
@@ -17571,6 +17682,7 @@
 81087.ee
 8109.ee
 811.ee
+8110.ee
 81100.ee
 81103.ee
 81106.ee
@@ -17600,6 +17712,7 @@
 8123.ee
 81238.ee
 8124.ee
+81245.ee
 8125.ee
 81253.ee
 81259.ee
@@ -17738,6 +17851,7 @@
 81915.ee
 81917.ee
 8192.ee
+81920.ee
 81923.ee
 81925.ee
 81926.ee
@@ -17911,6 +18025,7 @@
 82768.ee
 8277.ee
 8278.ee
+82786.ee
 8279.ee
 828.ee
 8280.ee
@@ -18034,6 +18149,7 @@
 8342.ee
 8343.ee
 83430.ee
+8344.ee
 8345.ee
 8346.ee
 8347.ee
@@ -18069,6 +18185,7 @@
 83612.ee
 83613.ee
 8362.ee
+83623.ee
 83629.ee
 8363.ee
 83632.ee
@@ -18282,6 +18399,7 @@
 84735.ee
 84739.ee
 8474.ee
+84742.ee
 8475.ee
 84754.ee
 8477.ee
@@ -18473,6 +18591,7 @@
 85678.ee
 8568.ee
 8569.ee
+85699.ee
 857.ee
 8570.ee
 8571.ee
@@ -18526,6 +18645,7 @@
 85889.ee
 8589.ee
 85892.ee
+85895.ee
 859.ee
 8590.ee
 85902.ee
@@ -18662,6 +18782,7 @@
 86525.ee
 86528.ee
 8653.ee
+8654.ee
 8655.ee
 8656.ee
 8657.ee
@@ -19143,6 +19264,7 @@
 8871.ee
 88711.ee
 8872.ee
+88723.ee
 8873.ee
 8874.ee
 8875.ee
@@ -19278,6 +19400,7 @@
 8901.ee
 89012.ee
 89013.ee
+89014.ee
 89019.ee
 8902.ee
 8903.ee
@@ -19863,6 +19986,7 @@
 91865.ee
 9187.ee
 91872.ee
+9188.ee
 91882.ee
 9189.ee
 91893.ee
@@ -19909,6 +20033,7 @@
 9211.ee
 92112.ee
 9212.ee
+9213.ee
 92139.ee
 9214.ee
 92145.ee
@@ -19926,6 +20051,7 @@
 9220.ee
 92202.ee
 9221.ee
+92212.ee
 9222.ee
 92229.ee
 9223.ee
@@ -20191,6 +20317,7 @@
 9367.ee
 93677.ee
 93678.ee
+93679.ee
 9368.ee
 93684.ee
 9369.ee
@@ -20275,6 +20402,7 @@
 9412.ee
 94123.ee
 9413.ee
+94131.ee
 94134.ee
 9414.ee
 94147.ee
@@ -20352,10 +20480,12 @@
 9456.ee
 9457.ee
 9458.ee
+94582.ee
 9459.ee
 946.ee
 9460.ee
 9461.ee
+94611.ee
 94615.ee
 9462.ee
 9463.ee
@@ -20722,6 +20852,7 @@
 9658.ee
 96583.ee
 965836.ee
+96586.ee
 96588.ee
 9659.ee
 96597.ee
@@ -20810,6 +20941,7 @@
 96999.ee
 96k.ee
 97.ee
+9700.ee
 9701.ee
 97012.ee
 97017.ee
@@ -20872,6 +21004,7 @@
 97315.ee
 9732.ee
 97320.ee
+97328.ee
 9733.ee
 9735.ee
 9736.ee
@@ -20979,6 +21112,7 @@
 9791.ee
 9792.ee
 97923.ee
+97924.ee
 97926.ee
 9793.ee
 97931.ee
@@ -20988,6 +21122,7 @@
 9795.ee
 9796.ee
 97968.ee
+97969.ee
 9797.ee
 97972.ee
 97978.ee
@@ -21095,6 +21230,7 @@
 98504.ee
 98508.ee
 9851.ee
+9852.ee
 98523.ee
 9853.ee
 98532.ee
@@ -21301,6 +21437,7 @@
 9951.ee
 99519.ee
 9952.ee
+99526.ee
 9953.ee
 99530.ee
 9954.ee
@@ -23043,6 +23180,7 @@ adkoda.ee
 adkompas.ee
 adl.ee
 adlab.ee
+adlabs.ee
 adlain.ee
 adlas.ee
 adled.ee
@@ -23165,7 +23303,6 @@ adria.ee
 adrian.ee
 adrianacuadros.ee
 adrianalexanderkargin.ee
-adrianaviks.ee
 adriankargin.ee
 adrien.ee
 adrik.ee
@@ -23615,6 +23752,7 @@ aeteten.ee
 aethel.ee
 aether.ee
 aetherstudio.ee
+aethertrade.ee
 aetika.ee
 aetmaaparandus.ee
 aetosinvest.ee
@@ -23836,6 +23974,7 @@ agenticsystems.ee
 agentid.ee
 agentify.ee
 agentik.ee
+agentlab.ee
 agento.ee
 agentpill.ee
 agentr.ee
@@ -24470,6 +24609,7 @@ aiandusnoustaja.ee
 aiandusprof.ee
 aiandusraamatud.ee
 aianipid.ee
+aianipp.ee
 aianurk.ee
 aiapaigaldamine.ee
 aiapaigaldus.ee
@@ -24747,6 +24887,7 @@ aikorehitus.ee
 aikratt.ee
 aiks.ee
 aiku.ee
+aikuhome.ee
 aikursus.ee
 aikursused.ee
 aikuto-models.ee
@@ -24906,6 +25047,7 @@ airaadio.ee
 airaamatupidaja.ee
 airad.ee
 airahome.ee
+airakendajad.ee
 airakendamine.ee
 airalo.com.ee
 airalo.ee
@@ -25132,6 +25274,7 @@ aisa.ee
 aisa8.ee
 aisadamakapten.ee
 aisakvartal.ee
+aisalon.ee
 aisamajutus.ee
 aisance.ee
 aisapoik10.ee
@@ -25213,7 +25356,6 @@ aitooted.ee
 aitootuba.ee
 aitop.ee
 aitovex.ee
-aitr.ee
 aitrace.ee
 aitreening.ee
 aitri.ee
@@ -25290,6 +25432,7 @@ ajagraafik.ee
 ajahaldus.ee
 ajahammas.ee
 ajaheli.ee
+ajahoidja.ee
 ajahunt.ee
 ajajoon.ee
 ajajuhtimine.ee
@@ -26280,7 +26423,6 @@ aleksdetailing.ee
 aleksei.ee
 alekseimershin.ee
 aleksejev.ee
-aleksi.ee
 aleksi1.ee
 aleksi16.ee
 aleksiapartments.ee
@@ -29557,6 +29699,7 @@ apellet.ee
 apellets.ee
 apellis.ee
 apelsin.ee
+apelsinhuvikeskus.ee
 apelsinine.ee
 apelsinka.ee
 apentrans.ee
@@ -30163,6 +30306,8 @@ archi.ee
 archico.ee
 archideco.ee
 archie.ee
+archies.com.ee
+archies.ee
 archiesfootwear.ee
 archietech.ee
 archiethejewler.ee
@@ -30970,7 +31115,6 @@ army.ee
 armylaw.ee
 armyndipood.ee
 arn.ee
-arnatusmoobel.ee
 arne.ee
 arneauto.ee
 arneg.ee
@@ -32143,7 +32287,6 @@ asics.ee
 asicstiger.com.ee
 asicstiger.ee
 asigna.ee
-asik.ee
 asikarikas.ee
 asimuut.ee
 asine.ee
@@ -32716,7 +32859,6 @@ athletium.ee
 athliit.ee
 athos.ee
 athpodcast.ee
-athsihh.ee
 ati.ee
 atiba.ee
 atica.ee
@@ -33213,7 +33355,6 @@ aurakeskus.ee
 aurakohvik.ee
 aural.ee
 aurala.ee
-auralis.ee
 auralume.ee
 auramaagia.ee
 auramaris.ee
@@ -33386,6 +33527,7 @@ austraaliakarjakoer.ee
 austraaliasse.ee
 austral.ee
 australia.ee
+australian-bodycare.ee
 australianbuffalosauce.ee
 australiangold.ee
 australiaonline.ee
@@ -33540,7 +33682,6 @@ autoarena.ee
 autoarendus.ee
 autoarhiiv.ee
 autoari.ee
-autoarikas.ee
 autoarsenal.ee
 autoart.ee
 autoasi.ee
@@ -33774,6 +33915,7 @@ autohome.ee
 autohooldus.ee
 autohooldus123.ee
 autohooldus24.ee
+autohooldusabi.ee
 autohoolduskeskus.ee
 autohoov.ee
 autohospidal.ee
@@ -34403,7 +34545,6 @@ autostarterid.ee
 autostat.ee
 autostatistika.ee
 autostereo.ee
-autostock.ee
 autostudio.ee
 autostuudio.ee
 autostvabaks.ee
@@ -34919,6 +35060,7 @@ averjanov.ee
 avermp.ee
 avern.ee
 avero.ee
+averoconsulting.ee
 averon.ee
 averonixsystems.ee
 averox.ee
@@ -35767,6 +35909,7 @@ balancehub.ee
 balancered.ee
 balanceworksaccounting.ee
 balancify.ee
+balans.ee
 balansa.ee
 balanse.ee
 balanset.ee
@@ -37699,6 +37842,7 @@ bellarose.ee
 bellascafeandgrill.ee
 bellavera.ee
 bellaverde.ee
+bellavita.ee
 bellazzo.ee
 bellcom.ee
 belle.ee
@@ -38143,6 +38287,7 @@ bestforpets.ee
 bestfriend.ee
 bestfries.ee
 bestfruit.ee
+bestgames.ee
 bestgate.ee
 bestguides.ee
 besthair.ee
@@ -38453,6 +38598,7 @@ bevi.ee
 bevira.ee
 bevli.ee
 bevog.ee
+bevolent.ee
 bevtr.ee
 bewe.ee
 bewebb.ee
@@ -40287,7 +40433,6 @@ bodylanguageacademy.ee
 bodyline.ee
 bodylove.ee
 bodymarbling.ee
-bodymed.ee
 bodymind.ee
 bodymod.ee
 bodyparts.ee
@@ -40619,6 +40764,7 @@ bonsoya.ee
 bonsu.ee
 bonsuna.ee
 bont.ee
+bonteno.ee
 bontour.ee
 bonum.ee
 bonumed.ee
@@ -40804,6 +40950,7 @@ boostkasyno.ee
 boostlab.ee
 boostnup.ee
 boostshop.ee
+boosttr.ee
 boostup.ee
 boostvasino.ee
 boostworks.ee
@@ -42594,6 +42741,7 @@ bwinw.ee
 bwmetall.ee
 bws.ee
 bwsstudio.ee
+bwstudio.ee
 bwt-diamond.ee
 bwt.ee
 bwxib.ee
@@ -42625,6 +42773,7 @@ byd-eesti.ee
 byd.com.ee
 byd.ee
 bydauto.ee
+bydavid.ee
 bydcars.ee
 bydfq.ee
 bydistribution.ee
@@ -43616,7 +43765,6 @@ carlbilder.ee
 carles.ee
 carlex.ee
 carlexauto.ee
-carlife.ee
 carline.ee
 carlink.ee
 carlmarcusveide.ee
@@ -43879,6 +44027,7 @@ carzone.ee
 cas.ee
 casa.ee
 casabella.ee
+casabellavita.ee
 casablanca.ee
 casacarpets.ee
 casacharlize.ee
@@ -43924,7 +44073,6 @@ casen.ee
 caseshop.ee
 casestation.ee
 cash-back.ee
-cash.ee
 cash24.ee
 cash360.ee
 cashambaravi.ee
@@ -44621,6 +44769,7 @@ cewe.ee
 cewood.ee
 cexpert.ee
 ceylontrading.ee
+ceylonwok.ee
 ceyolore.ee
 cezar.ee
 cf.ee
@@ -45058,6 +45207,7 @@ chinawok.ee
 chinchin.ee
 chinese.ee
 chingly.ee
+chino.ee
 chip-tuning.ee
 chip.ee
 chip24.ee
@@ -46217,6 +46367,7 @@ cmg.ee
 cmi.ee
 cmjnu.ee
 cmk.ee
+cmkfoto.ee
 cml-ai.ee
 cml-life.ee
 cmlprint.ee
@@ -46718,6 +46869,7 @@ colourprint.ee
 colours-of-the-world.ee
 coloursoftheworld.ee
 colson.ee
+colty.ee
 columbia-kivi.ee
 columbia.ee
 columbiasportswear.ee
@@ -46881,7 +47033,6 @@ companer.ee
 companies.ee
 companify.ee
 companion.ee
-company-for-business.ee
 company.ee
 company360.ee
 companyconsult.ee
@@ -47394,6 +47545,7 @@ coolcrystal.ee
 cooldad.ee
 cooldesign.ee
 cooldrive.ee
+cooledsolutions.ee
 cooler.ee
 coolergy.ee
 coolerin.ee
@@ -48029,7 +48181,6 @@ creativegeneration.ee
 creativehands.ee
 creativeherbert.ee
 creativeindustries.ee
-creativejobs.ee
 creativel.ee
 creativem.ee
 creativemeca.ee
@@ -49926,6 +50077,7 @@ dealsonwheels.ee
 dealspace.ee
 dealum.ee
 dealz.ee
+dean.ee
 deana.ee
 deananoop.ee
 deanna.ee
@@ -50583,7 +50735,6 @@ denmark.ee
 denmer.ee
 denon.ee
 denoram.ee
-denorehitus.ee
 denova.ee
 denpro.ee
 denri.ee
@@ -51473,6 +51624,7 @@ digiekraan.ee
 digiekraanid.ee
 digielamus.ee
 digielu.ee
+digieur.ee
 digieuro-ekp.ee
 digieuro-el.ee
 digieuro-euroopa.ee
@@ -51659,6 +51811,7 @@ diginotar.ee
 diginupp.ee
 diginupud.ee
 diginurk.ee
+diginutik.ee
 digio.ee
 digiois.ee
 digioksjon.ee
@@ -55247,6 +55400,7 @@ ebony.ee
 ebook.ee
 ebookers.ee
 ebooking.ee
+ebooks.ee
 eboonuskood.ee
 ebox.ee
 ebr.ee
@@ -55591,7 +55745,6 @@ ecotextile.ee
 ecotimberg.ee
 ecotourism.ee
 ecotr.ee
-ecotrade.ee
 ecotrix.ee
 ecotsement.ee
 ecotuning.ee
@@ -56296,6 +56449,7 @@ eestichan.ee
 eestichem.ee
 eesticonsulting.ee
 eesticooppank.ee
+eesticx.ee
 eestidigiriigikeskus.ee
 eestidiisel.ee
 eestidiivan.ee
@@ -56355,7 +56509,6 @@ eestifotopank.ee
 eestify.ee
 eestigaas.ee
 eestigamefest.ee
-eestigeneraator.ee
 eestigeoloog.ee
 eestigiid.ee
 eestigiidideliit.ee
@@ -56726,6 +56879,7 @@ eestirahvas.ee
 eestirahvusehe.ee
 eestirahvuskogu.ee
 eestirahvuskonverents.ee
+eestirajale.ee
 eestiralli.ee
 eestiraskeveohobune.ee
 eestiraudtee.ee
@@ -56844,6 +56998,7 @@ eestituur.ee
 eestiuluk.ee
 eestiunenoustajateliit.ee
 eestiuudised.ee
+eestiuuringupaneel.ee
 eestiuusmuusika.ee
 eestivabadus.ee
 eestivabaks.ee
@@ -58029,6 +58184,7 @@ ekklesia.ee
 ekklesiakoor.ee
 ekkliit.ee
 ekkm.ee
+ekks.ee
 ekksl.ee
 ekkt.ee
 ekky.ee
@@ -60110,6 +60266,7 @@ email.ee
 email1.ee
 emailer.ee
 emailid.ee
+emailmulti.ee
 emajabeebi.ee
 emajalaps.ee
 emajamina.ee
@@ -62378,7 +62535,6 @@ esd.ee
 esdesign.ee
 esdg.ee
 esdic.ee
-esdtp.ee
 esduo.ee
 ese.ee
 esea.ee
@@ -62824,7 +62980,6 @@ esteel.ee
 esteesalon.ee
 esteet.ee
 esteetika.ee
-esteetikakliinikud.ee
 esteetilinemeditsiin.ee
 esteetium.ee
 esteetvet.ee
@@ -62931,6 +63086,7 @@ esti.ee
 estia.ee
 estiahouse.ee
 estib.ee
+estic.ee
 estica.ee
 esticalab.ee
 esticeclub.ee
@@ -62960,7 +63116,6 @@ estima.ee
 estimate.ee
 estimation.ee
 estime.ee
-estimy.ee
 estinfilm.ee
 estinger.ee
 estinmetall.ee
@@ -63351,6 +63506,7 @@ estplace.ee
 estplain.ee
 estplant.ee
 estplast.ee
+estplay.ee
 estplorer.ee
 estplus.ee
 estply.ee
@@ -63492,6 +63648,7 @@ estweldtech.ee
 estwin.ee
 estwind.ee
 estwood.ee
+estwords.ee
 estwork.ee
 estworkline.ee
 estworld.ee
@@ -64867,6 +65024,7 @@ ewk.ee
 ewm.ee
 ewmarket.ee
 ewn.ee
+ewood.ee
 ewopharma.ee
 eworks.ee
 ewp.ee
@@ -67544,6 +67702,7 @@ firmasoomes.ee
 firmasport.ee
 firmastiil.ee
 firmastvabaks.ee
+firmategija.ee
 firmatodagliagricoltoriitaliani.ee
 firmatodagliagricoltoritaliani.ee
 firmatransport.ee
@@ -68571,7 +68730,6 @@ focused.ee
 focusestonia.ee
 focusgarden.ee
 focusit.ee
-focusmode.ee
 focusnordic.ee
 focusoffice.ee
 focuspoint.ee
@@ -69940,7 +70098,6 @@ freyo.ee
 freyssinet.ee
 freytakso.ee
 frezyderm.ee
-frf.ee
 frfvd.ee
 frfwb.ee
 fri.ee
@@ -69956,7 +70113,6 @@ frida-mom.ee
 frida.ee
 fridababy.ee
 fridafertility.ee
-fridajabjorn.ee
 fridakids.ee
 friday.ee
 friday13.ee
@@ -70775,7 +70931,6 @@ g28.ee
 g2a.ee
 g2f.ee
 g2g.ee
-g2grupp.ee
 g2k.ee
 g2kapital.ee
 g2m.ee
@@ -71312,6 +71467,7 @@ gast.ee
 gasterm.ee
 gasternomos.ee
 gaston.ee
+gastone.ee
 gastongrupp.ee
 gastrade.ee
 gastriccancerbiomarkers.ee
@@ -71833,6 +71989,7 @@ genus.ee
 genvagula.ee
 genz.ee
 genzfounders.ee
+geo-audit.ee
 geo-ops.ee
 geo.ee
 geoalus.ee
@@ -72141,6 +72298,7 @@ getinge.ee
 getinsurance.ee
 getit.ee
 getitdone.ee
+getkassy.ee
 getlit.ee
 getliv.ee
 getlucky.ee
@@ -72810,7 +72968,6 @@ globus-icits.ee
 globus.ee
 globuseesti.ee
 globusehitus.ee
-globuss.ee
 glock.ee
 gloevents.ee
 gloffy.ee
@@ -75031,7 +75188,6 @@ gurmeesool.ee
 gurmeesushi.ee
 gurmeetomat.ee
 gurmeeturg.ee
-gurmoov.ee
 guro.ee
 gurona.ee
 guru.ee
@@ -76627,7 +76783,6 @@ happyspinscasino.ee
 happysport.ee
 happysushi.ee
 happysystems.ee
-happytails.ee
 happytheka.ee
 happytrade.ee
 happyu.ee
@@ -78637,6 +78792,7 @@ henrietta.ee
 henrijeret.ee
 henrik.ee
 henrikehte.ee
+henriknormann.ee
 henrikrank.ee
 henriksson.ee
 henrikutsar.ee
@@ -80852,6 +81008,7 @@ hoover.ee
 hoovers.com.ee
 hoovi.ee
 hooviabi.ee
+hooviauto.ee
 hoovid.ee
 hoovidkorda.ee
 hooviehitus.ee
@@ -81425,7 +81582,6 @@ hsl.ee
 hslwn.ee
 hsm.ee
 hsnv.ee
-hsp.ee
 hss.ee
 hst.ee
 hsteam.ee
@@ -83343,6 +83499,7 @@ ilotrykk.ee
 ilove.ee
 iloveestonia.ee
 ilovegarden.ee
+iloveko.ee
 ilovematcha.ee
 ilovemum.ee
 ilovepdf.ee
@@ -84285,6 +84442,7 @@ infkapital.ee
 inflame.ee
 inflatsioon.ee
 inflectra.ee
+inflow.ee
 inflowexperience.ee
 influ.ee
 influencer.ee
@@ -84545,6 +84703,7 @@ infusionart.ee
 ing.ee
 inga.ee
 ingac.ee
+ingadesserdiateljee.ee
 ingaheamagi.ee
 ingakulmoja.ee
 ingalerii.ee
@@ -85065,6 +85224,7 @@ inspio.ee
 inspir.ee
 inspira.ee
 inspiraarium.ee
+inspiranna.ee
 inspiraproject.ee
 inspirasa.ee
 inspiration.ee
@@ -86461,6 +86621,7 @@ isu.ee
 isukas.ee
 isul.ee
 isupport.ee
+isuraamat.ee
 isutaja.ee
 isutekitaja.ee
 isuzu.ee
@@ -86912,7 +87073,6 @@ ivalopuutood.ee
 ivan.ee
 ivana.ee
 ivancsics.ee
-ivanov.com.ee
 ivanov.ee
 ivanova.ee
 ivansokolov.ee
@@ -87152,7 +87312,6 @@ jaagujahu.ee
 jaagumae.ee
 jaagupi.ee
 jaagupimangukool.ee
-jaagupisadam.ee
 jaaguptoome.ee
 jaagupvalma.ee
 jaaguranna.ee
@@ -87384,6 +87543,7 @@ jaelisse.ee
 jaesper.ee
 jaetkusuutlikkuse-auhind.ee
 jaetma.ee
+jag.ee
 jaga.ee
 jagaarve.ee
 jagada.ee
@@ -88515,6 +88675,7 @@ jiancai.ee
 jiasu.ee
 jiay.ee
 jib.ee
+jidokashift.ee
 jifev.ee
 jiffy.ee
 jifitiadir.ee
@@ -88761,7 +88922,6 @@ joa.ee
 joa5v.ee
 joabl.ee
 joahnnesguard.ee
-joakit.ee
 joala.ee
 joalatehnohub.ee
 joalis.ee
@@ -89666,6 +89826,7 @@ juhitud.ee
 juhkam.ee
 juhkami.ee
 juhkental.ee
+juhkentali.ee
 juhkentali14.ee
 juhkentali30.ee
 juhm.ee
@@ -91214,6 +91375,7 @@ kaidokubri.ee
 kaidopajumaa.ee
 kaidor.ee
 kaidorkahar.ee
+kaidoscustoms.ee
 kaidosk.ee
 kaidoteenused.ee
 kaidrino.ee
@@ -92952,6 +93114,7 @@ karlikeskus.ee
 karlikoogid.ee
 karlimoller.ee
 karlis.ee
+karljakatriin.ee
 karljoosepmark.ee
 karlkadalipp.ee
 karlkangur.ee
@@ -93588,6 +93751,8 @@ kasskoer.ee
 kassmozart.ee
 kassu.ee
 kassuk.ee
+kassy.ee
+kassypos.ee
 kast.ee
 kast24.ee
 kastaalia.ee
@@ -95383,6 +95548,7 @@ kerised.ee
 kerisekivi.ee
 kerjus.ee
 kerkne.ee
+kerksus.ee
 kerksuskeskus.ee
 kerksuskool.ee
 kerla.ee
@@ -95623,6 +95789,7 @@ keskpeetri.ee
 keskprojekt.ee
 keskraamatukogu.ee
 keskranna.ee
+keskring.ee
 kesktee.ee
 kesktee30.ee
 kesktolmuimeja.ee
@@ -96745,7 +96912,6 @@ kingamarket.ee
 kingapood.ee
 kingaprof.ee
 kingapuhastusmasinad.ee
-kingaresto.ee
 kingarms.ee
 kingat.ee
 kingavaljak.ee
@@ -99695,6 +99861,7 @@ kogemuslabor.ee
 kogemusnoustaja.ee
 kogemusnoustajad.ee
 kogemusnoustamine.ee
+kogemuspagas.ee
 kogemusrada.ee
 kogemustarkus.ee
 kogemustee.ee
@@ -100060,6 +100227,7 @@ koikcamp.ee
 koike.ee
 koikgrillid.ee
 koikkaablid.ee
+koikkorda.ee
 koiklaenud.ee
 koikloteriid.ee
 koikmerele.ee
@@ -100958,6 +101126,7 @@ koodikaru.ee
 koodikast.ee
 koodikatel.ee
 koodikeel.ee
+koodikiht.ee
 koodikiri.ee
 koodikirjutajad.ee
 koodiklubi.ee
@@ -101298,7 +101467,6 @@ koosvormi.ee
 kootplaan.ee
 kootsi.ee
 kootsing.ee
-kooud.ee
 koov.ee
 koovit.ee
 koozie.ee
@@ -102614,6 +102782,7 @@ kriisiinfo.ee
 kriisiinfoteenus.ee
 kriisiinfotelefon.ee
 kriisijuhised.ee
+kriisijuht.ee
 kriisikaart.ee
 kriisikindel.ee
 kriisikindlus.ee
@@ -103998,6 +104167,7 @@ kultuurimaja.ee
 kultuuriministeerium.ee
 kultuuriminister.ee
 kultuurimois.ee
+kultuurinadal.ee
 kultuurinimel.ee
 kultuurioo.ee
 kultuuriosakond.ee
@@ -104045,7 +104215,6 @@ kulud.ee
 kuluexpert.ee
 kulukaubad.ee
 kulukaubandus.ee
-kulumaterjalid.ee
 kuluosad.ee
 kuluradar.ee
 kulutarbed.ee
@@ -104861,7 +105030,6 @@ kuusar.ee
 kuusaru.ee
 kuusaun.ee
 kuusdisain.ee
-kuuse.ee
 kuuseaiand.ee
 kuuseart.ee
 kuused.ee
@@ -106621,7 +106789,6 @@ lamellrehvid.ee
 lamemaa.ee
 lamemaalane.ee
 lamemaalased.ee
-lamemme.ee
 lamentheverte.ee
 lamerra.ee
 lami.ee
@@ -108942,7 +109109,6 @@ lemmikul.ee
 lemmikule.ee
 lemmikulugu.ee
 lemmikupood.ee
-lemmikupusa.ee
 lemmikusalong.ee
 lemmikutele.ee
 lemmikutoit.ee
@@ -111953,6 +112119,7 @@ loci.ee
 lock.ee
 lockbook.ee
 lockbox.ee
+lockedin.ee
 lockerest.ee
 lockersolutions.ee
 lockforce.ee
@@ -115908,7 +116075,6 @@ mahlfishing.ee
 mahno.ee
 mahonidisain.ee
 maht.ee
-mahtdesign.ee
 mahtra.ee
 mahtrakool.ee
 mahtramuuseum.ee
@@ -115936,6 +116102,7 @@ maia.ee
 maiababy.ee
 maiadekalender.ee
 maiakardla.ee
+maiamangud.ee
 maiaproperty.ee
 maiapteek.ee
 maias.ee
@@ -116155,6 +116322,7 @@ maitsemarket.ee
 maitsemeed.ee
 maitsemesi.ee
 maitsenauding.ee
+maitsepaev.ee
 maitsepeatus.ee
 maitsepood.ee
 maitsering.ee
@@ -116764,6 +116932,7 @@ mamedov.ee
 mamedova.ee
 mameka.ee
 mamekor.ee
+mamela.ee
 mameta.ee
 mametal.ee
 mametec.ee
@@ -116942,7 +117111,6 @@ mangupank.ee
 mangupark.ee
 mangupeegel.ee
 mangupesa.ee
-manguplaanet.ee
 manguplaneet.ee
 mangupleiss.ee
 mangupood.ee
@@ -118459,6 +118627,7 @@ massaazikoda.ee
 massaazikool.ee
 massaazikoolitus.ee
 massaazikunst.ee
+massaaziliisu.ee
 massaaziliit.ee
 massaazilmapuu.ee
 massaazipood.ee
@@ -118738,7 +118907,6 @@ matjan.ee
 matk.ee
 matk24.ee
 matka.ee
-matka24.ee
 matkaabi.ee
 matkaamet.ee
 matkaauto.ee
@@ -121774,7 +121942,6 @@ metalworkers.ee
 metalworks.ee
 metalworld.ee
 metalysium.ee
-metamail.ee
 metamart.ee
 metameditsiinikeskus.ee
 metameedik.ee
@@ -122302,7 +122469,6 @@ metsaylikool.ee
 metscha.ee
 metsen.ee
 metser.ee
-metshaldja-loodustooted.ee
 metshaljas.ee
 metsik.ee
 metsikeesti.ee
@@ -127844,6 +128010,7 @@ musikal.ee
 musike.ee
 musipeod.ee
 musipood.ee
+musiqon.ee
 musirull.ee
 musistudio.ee
 musita.ee
@@ -128212,7 +128379,6 @@ muzi.ee
 muziker.ee
 mv-kate.ee
 mv.ee
-mv1.ee
 mva3f.ee
 mvagro.ee
 mvagusta.ee
@@ -128305,6 +128471,7 @@ mxt.ee
 mxteamestonia.ee
 mxza.ee
 my-cafe.ee
+my-helpie.ee
 my-hosting.ee
 my-kids.ee
 my-photo.ee
@@ -129392,7 +129559,6 @@ nanas.ee
 nand.ee
 nandobio.ee
 nandodroid.ee
-nanito.ee
 nann.ee
 nannic.ee
 nanny.ee
@@ -130559,6 +130725,7 @@ netiarst.ee
 netiarve.ee
 netiarvutid.ee
 netic.ee
+netico.ee
 netidoktor.ee
 netiemme.ee
 netiev.ee
@@ -130566,7 +130733,6 @@ netifoto.ee
 netify.ee
 netigo.ee
 netihind.ee
-netihunt.ee
 netikaart.ee
 netikaltsukas.ee
 netikasiino.com.ee
@@ -132505,6 +132671,7 @@ norda.ee
 nordab.ee
 nordabet.ee
 nordaccounting.ee
+nordach.ee
 nordactive.ee
 nordads.ee
 nordaid.ee
@@ -135869,6 +136036,7 @@ okkatused.ee
 okkeskus.ee
 okko.ee
 okkoproducts.ee
+okli.ee
 okliving.ee
 okm.ee
 okman.ee
@@ -136343,7 +136511,6 @@ olybetcasino.ee
 olybetevents.ee
 olybetgift.ee
 olybetgrill.ee
-olybetkasiino.ee
 olybetpoker.ee
 olybetsports.ee
 olybetsportsbar.ee
@@ -137044,7 +137211,6 @@ oobazaar.ee
 oobik.ee
 oobiksaarepalkmajad.ee
 oobiku.ee
-oobikunoiakook.ee
 oobikusilm.ee
 ooc.ee
 oocl.ee
@@ -138896,7 +139062,6 @@ ozvion.ee
 ozybox.ee
 ozync.ee
 ozz.ee
-ozza.ee
 ozzlights.ee
 p-10.ee
 p-b.ee
@@ -138954,6 +139119,7 @@ p81property.ee
 p85.ee
 p88.ee
 p888.ee
+p8a.ee
 p9.ee
 pa.ee
 pa24.ee
@@ -139070,6 +139236,7 @@ paasi.ee
 paasik.ee
 paasikiri.ee
 paasiku.ee
+paaskula.ee
 paaskulavesi.ee
 paast.ee
 paastala.ee
@@ -141718,7 +141885,6 @@ pc-specialist.ee
 pc-specialists.ee
 pc-zentrum.ee
 pc.ee
-pc1.ee
 pc24.ee
 pc28.ee
 pc65.ee
@@ -142173,6 +142339,7 @@ pelenanie.ee
 pelgu.ee
 pelgulill.ee
 pelgulinn.ee
+pelgulinna.ee
 pelgulinnaautorent.ee
 pelgulinnajuuksur.ee
 pelgulinnakool.ee
@@ -142650,6 +142817,7 @@ pereoed.ee
 pereoptika.ee
 pereos.ee
 pereoutlet.ee
+perepaev.ee
 perepagar.ee
 perepaik.ee
 perepesa.ee
@@ -142889,7 +143057,6 @@ personaliseeri.ee
 personaliseeritud-kingitused.ee
 personaliseeritud.ee
 personaliseeritudkingitused.ee
-personaliseeritudsargid.ee
 personalispetsialist.ee
 personalitarkvara.ee
 personalitas.ee
@@ -143416,6 +143583,7 @@ philipsshop.ee
 phillips66.ee
 phillips66co.ee
 phillips66company.ee
+philomed.ee
 philosophersston.ee
 philosophersstone.ee
 philotech.ee
@@ -143497,6 +143665,7 @@ phr.ee
 phronesis.ee
 phuket.ee
 phuket24.ee
+phx.ee
 phxc.ee
 phy.ee
 phycosci.ee
@@ -144489,7 +144658,6 @@ pips.ee
 pipsonehitus.ee
 pir.ee
 piraadid.ee
-piraadilaev.ee
 piraadipaat.ee
 piraadipartei.ee
 piraat.ee
@@ -145020,7 +145188,6 @@ plan8.ee
 plana.ee
 planandpay.ee
 planaschuliganas.ee
-planb.ee
 planbase.ee
 planbox.ee
 planc.ee
@@ -145070,6 +145237,7 @@ planningplus.ee
 planningpoker.ee
 plannja.ee
 plannum.ee
+plano.ee
 planora.ee
 planpay.ee
 planpro.ee
@@ -145775,6 +145943,7 @@ pohjarannik.ee
 pohjarannikuregatt.ee
 pohjaringi.ee
 pohjataht.ee
+pohjatallinn.ee
 pohjatallinnahambakliinik.ee
 pohjatooma.ee
 pohjatransport.ee
@@ -146427,6 +146596,7 @@ porandahooldus.ee
 porandaingel.ee
 porandakaitse.ee
 porandakeskus.ee
+porandakratt.ee
 porandakute.ee
 porandalihvimine.ee
 porandalihviminetallinn.ee
@@ -147486,7 +147656,6 @@ primaver.ee
 primavera.ee
 primaverafurniture.ee
 primaveralife.ee
-primdecor.ee
 prime.ee
 primealliance.ee
 primeassist.ee
@@ -148600,7 +148769,6 @@ prompting.ee
 promptlab.ee
 promptly.ee
 prompts.ee
-promt.ee
 promuhu.ee
 promuspluss.ee
 promx.ee
@@ -148680,7 +148848,6 @@ propatriasemper.ee
 propcgamer.ee
 propedicure.ee
 propeller.ee
-propellerserv.ee
 propemare.ee
 proper.ee
 properagency.ee
@@ -150325,6 +150492,7 @@ puslekas.ee
 puslekeskus.ee
 puslelaenutus.ee
 puslik.ee
+pussi.ee
 pussikeskus.ee
 pussy.ee
 put.ee
@@ -151741,7 +151909,6 @@ rabasaunad.ee
 rabasosin.ee
 rabatalu.ee
 rabatti.ee
-rabatud.ee
 rabav.ee
 rabaveere.ee
 rabaverefarmid.ee
@@ -152267,6 +152434,7 @@ rahumajad.ee
 rahumassaaz.ee
 rahumassaazid.ee
 rahumeel.ee
+rahumissa.ee
 rahunaine.ee
 rahunimel.ee
 rahuoja.ee
@@ -153783,6 +153951,7 @@ raunopaju.ee
 raunopeets.ee
 raunopol.ee
 raunoreilson.ee
+raupatrans.ee
 raur.ee
 rausch.ee
 rauschi.ee
@@ -153943,11 +154112,9 @@ raxmotors.ee
 raxoest.ee
 raxos.ee
 raxtonis.ee
-ray-ban.ee
 ray.ee
 rayaldee.ee
 rayan.ee
-rayban.ee
 raycare.ee
 raycast.ee
 rayfoil.ee
@@ -154715,6 +154882,7 @@ reforms.ee
 refpro.ee
 refr.ee
 reframe.ee
+reframeagency.ee
 refresh.ee
 refriger.ee
 refron.ee
@@ -154934,6 +155102,7 @@ rehvid24.ee
 rehvid24online.ee
 rehvid24outlet.ee
 rehvid365.ee
+rehvid4.ee
 rehvidabc.ee
 rehvidbaltic.ee
 rehvidekeskus.ee
@@ -155803,6 +155972,7 @@ remondimeistrid.ee
 remondin.ee
 remondipakkumised.ee
 remondipartner.ee
+remondiplaan.ee
 remondiplace.ee
 remondipoisid.ee
 remondipood.ee
@@ -156617,6 +156787,7 @@ resonare.ee
 resonia.ee
 resons.ee
 resopal.ee
+resora.ee
 resort.ee
 resound.ee
 resourcery.ee
@@ -156736,6 +156907,7 @@ restomainer.ee
 restomaster.ee
 restomaster24.ee
 restomod.ee
+reston.ee
 restonia.ee
 restonipernaadi.ee
 restopoint.ee
@@ -157569,7 +157741,6 @@ rihard.ee
 rihe.ee
 riher.ee
 rihm.ee
-rihmad.ee
 rihmawabrik.ee
 riho.ee
 rihokruuv.ee
@@ -159450,6 +159621,7 @@ roofservice.ee
 roofsolar.ee
 rooftec.ee
 roofton.ee
+rooftop.ee
 roofy.ee
 roog.ee
 roogakatus.ee
@@ -164037,6 +164209,7 @@ scrawl.ee
 scream.ee
 screee.ee
 screen.ee
+screenbite.ee
 screenbuild.ee
 screenruloo.ee
 screenrulood.ee
@@ -165546,6 +165719,7 @@ serviceparts.ee
 serviceplus.ee
 servicepoint.ee
 servicepro.ee
+serviceremind.ee
 services.ee
 serviceskills.ee
 serviceteam.ee
@@ -165599,6 +165773,7 @@ sesok.ee
 sesoma.ee
 sessa.ee
 sessel.ee
+sessele.ee
 sessio.ee
 session.ee
 sessions.ee
@@ -167861,6 +168036,7 @@ siromedpharma.ee
 siromets.ee
 siromo.ee
 sirona.ee
+sironest.ee
 sironix.ee
 sirosa.ee
 sirotin.ee
@@ -168929,7 +169105,6 @@ slimm.ee
 slimmitrio.ee
 slimsphere.ee
 slimspheres.ee
-slimstore.ee
 slimvac.ee
 sline.ee
 slineglobal.ee
@@ -171276,6 +171451,7 @@ sova.ee
 sovaros.ee
 sovatron.ee
 sovek.ee
+sovelamedia.ee
 soveldaja.ee
 sovenok.ee
 soventer.ee
@@ -171923,7 +172099,6 @@ spordioksjon.ee
 spordipaev.ee
 spordipaevak.ee
 spordipaevakud.ee
-spordipanus.ee
 spordipanused.ee
 spordipanustamine.ee
 spordipartner.ee
@@ -173947,6 +174122,7 @@ studio-untold.ee
 studio.ee
 studio1.ee
 studio108.ee
+studio139.ee
 studio202.ee
 studio22.ee
 studio27.ee
@@ -174199,6 +174375,7 @@ suda.ee
 sudacron.ee
 sudafed.ee
 sudak.ee
+sudalinn.ee
 sudalinna.ee
 sudalinnakoristus.ee
 sudalinnaostupaevad.ee
@@ -176996,6 +177173,7 @@ takis.ee
 takistus.ee
 takistuskross.ee
 takistusrada.ee
+takita.ee
 takitok.ee
 takjas.ee
 takkinvest.ee
@@ -177028,7 +177206,6 @@ taksoautorent.ee
 taksobuss.ee
 taksod.ee
 taksojuht.ee
-taksoke.ee
 taksokeskus.ee
 taksopark.ee
 taksopartner.ee
@@ -177303,6 +177480,7 @@ tallinnaspordikeskus.ee
 tallinnastrateegiakeskus.ee
 tallinnasuveniir.ee
 tallinnasyda.ee
+tallinnatasku.ee
 tallinnateemant.ee
 tallinnateenused.ee
 tallinnatervis.ee
@@ -179970,6 +180148,7 @@ teeinfo.ee
 teeinfra.ee
 teeise.ee
 teeiseveeb.ee
+teejakohvi.ee
 teejakohvipood.ee
 teejatee.ee
 teejays.ee
@@ -180595,7 +180774,6 @@ tekateks.ee
 tekdrives.ee
 teke.ee
 tekefit.ee
-tekehitus.ee
 tekeli.ee
 tekelson.ee
 tekero.ee
@@ -181749,7 +181927,6 @@ terramow.ee
 terran.ee
 terrana.ee
 terranews.ee
-terranews24.ee
 terrano.ee
 terranova.ee
 terrapark.ee
@@ -183950,6 +184127,7 @@ tkk.ee
 tkkaabel.ee
 tkkatused.ee
 tkkdb.ee
+tkkeskus.ee
 tkkk.ee
 tkkool.ee
 tkkt.ee
@@ -184817,6 +184995,7 @@ toniskoiv.ee
 toniskons.ee
 toniskotsar.ee
 tonislonis.ee
+tonismae.ee
 tonismagi.ee
 tonismals.ee
 tonisorg.ee
@@ -184860,7 +185039,6 @@ tonybetcasino.ee
 tonybetcasinos.ee
 tonybeteesti.ee
 tonybetest.ee
-tonybetkasiino.ee
 tonybetpoker.ee
 tonybets.ee
 tonychocolonely.ee
@@ -188194,6 +188372,7 @@ tulemused.ee
 tulemusi.ee
 tulemuslikkusetreenimne.ee
 tulen.ee
+tulenahtavale.ee
 tuleoht.ee
 tuleohutus.ee
 tuleohutus24.ee
@@ -188446,6 +188625,7 @@ tunne.ee
 tunnefest.ee
 tunnekoera.ee
 tunnel.ee
+tunneli.ee
 tunnelipilet.ee
 tunnelipiletid.ee
 tunnelkraav.ee
@@ -189051,6 +189231,7 @@ tuvasta.ee
 tuvera.ee
 tuvi.ee
 tuvi24.ee
+tuvigroup.ee
 tuvikene.ee
 tuvipay.ee
 tuvipost.ee
@@ -189134,6 +189315,7 @@ tvmeedia.ee
 tvmk.ee
 tvmkaubandus.ee
 tvn.ee
+tvnk.ee
 tvo.ee
 tvoikod.ee
 tvoipsiholog.ee
@@ -189297,6 +189479,7 @@ typo3.ee
 tyr.ee
 tyra.ee
 tyre.ee
+tyre2.ee
 tyrelink.ee
 tyremarket.ee
 tyremould.ee
@@ -192476,7 +192659,6 @@ valerii.ee
 valero.ee
 valeron.ee
 valeroon.ee
-valeryd.ee
 valesokkeli.ee
 valestori.ee
 valete.ee
@@ -192841,7 +193023,6 @@ valkjuunior.ee
 valkla.ee
 valklaforell.ee
 valklarand.ee
-valknut.ee
 valkonen.ee
 valkri.ee
 valkron.ee
@@ -193597,7 +193778,6 @@ varjeplaan.ee
 varju.ee
 varjualused.ee
 varjukass.ee
-varjukoht.ee
 varjume.ee
 varjumine.ee
 varjumisabi.ee
@@ -193905,6 +194085,7 @@ vaug.ee
 vauhaldus.ee
 vauidee.ee
 vaukool.ee
+vauleht.ee
 vaulk.ee
 vault.ee
 vault57.ee
@@ -194145,7 +194326,6 @@ veebidisain.ee
 veebidisainer.ee
 veebidkorda.ee
 veebidoktor.ee
-veebidomeen.ee
 veebieeva.ee
 veebiehitaja.ee
 veebiehitus.ee
@@ -194254,8 +194434,11 @@ veebimeister.ee
 veebimeistrid.ee
 veebimekoos.ee
 veebimets.ee
+veebimetsarendus.ee
 veebimetsdisain.ee
+veebimetsgrupp.ee
 veebimetsstuudio.ee
+veebimetstiim.ee
 veebinar.ee
 veebinaut.ee
 veebindus.ee
@@ -194285,6 +194468,7 @@ veebipunkt.ee
 veebiraadio.ee
 veebiraamatukogu.ee
 veebiradar.ee
+veebirakendus.ee
 veebirakendused.ee
 veebiratsep.ee
 veebirebane.ee
@@ -194561,7 +194745,6 @@ vegastauto.ee
 vegatours.ee
 vegazone.ee
 vegb12.ee
-vegcafe.ee
 vege.ee
 vegeburger.ee
 vegekspert.ee
@@ -194574,7 +194757,6 @@ veggi.ee
 veggiebox.ee
 veggo.ee
 veggoshop.ee
-veghouse.ee
 vegmachine.ee
 vegochef.ee
 vegotar.ee
@@ -196073,7 +196255,6 @@ viazor.ee
 vib.ee
 vibalyze.ee
 vibe-code.ee
-vibe-koodimine.ee
 vibe.ee
 vibe2code.ee
 vibeauto.ee
@@ -196089,7 +196270,6 @@ vibeexpress.ee
 vibehub.ee
 vibeish.ee
 vibekood.ee
-vibekoodimine.ee
 vibekoodimise-akadeemia.ee
 vibemarketing.ee
 vibemerch.ee
@@ -196261,6 +196441,7 @@ videovalvepartner.ee
 videovalveseadmed.ee
 videovalvur.ee
 videovanad.ee
+videovik.ee
 videovision.ee
 vider.ee
 videsign.ee
@@ -197577,6 +197758,7 @@ virag.ee
 virage.ee
 viraito.ee
 viral.ee
+viraltr.ee
 viram.ee
 virasmart.ee
 virbac.ee
@@ -200908,7 +201090,6 @@ wefy.ee
 weg.ee
 wega.ee
 wegatred.ee
-wegbaltic.ee
 wegeesti.ee
 weger.ee
 wegestonia.ee
@@ -201794,7 +201975,6 @@ windtechengineering.ee
 windway.ee
 windyvan.ee
 wine-gate.ee
-wine-koodimine.ee
 wine.ee
 wine24.ee
 wine2home.ee
@@ -201807,7 +201987,6 @@ winebar.ee
 winebook.ee
 wineclub.ee
 wineco.ee
-winecode.ee
 winecoding.ee
 winecogaas.ee
 winecogas.ee
@@ -201819,7 +201998,6 @@ wineguide.ee
 winehorizon.ee
 winehouse.ee
 wineinvest.ee
-winekoodimine.ee
 wineland.ee
 winelibrary.ee
 winelink.ee
@@ -205891,7 +206069,6 @@ xn--ngila-kva.ee
 xn--ngu-nna.ee
 xn--nhtamatudjtmed-5hbja.ee
 xn--nhtamatudloomad-0kb.ee
-xn--niame-jra9i.ee
 xn--nid-ona.ee
 xn--nide-loa.ee
 xn--nidud-gra.ee
@@ -207380,7 +207557,6 @@ xn--themees-5wa.ee
 xn--themevilla-q5ad.ee
 xn--thendusruum-l8a.ee
 xn--thenrija-0zad.ee
-xn--thepeenar-v2a.ee
 xn--theresidentsid-5hb.ee
 xn--thesaju-5wa.ee
 xn--thesit-bua3l.ee
@@ -207718,6 +207894,7 @@ xn--tuksimaailm-ffb.ee
 xn--tuksiproff-2bb.ee
 xn--tukur-dua.ee
 xn--tulbiie-50a.ee
+xn--tulenhtavale-kcb.ee
 xn--tuleohutuslevaatus-v6b.ee
 xn--tuleohutuspevik-blb.ee
 xn--tulerimaja-t5a.ee
